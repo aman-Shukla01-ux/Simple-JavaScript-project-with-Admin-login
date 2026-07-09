@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Panel - ShopNow</title>
+  <link rel="stylesheet" href="styles/main.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <div class="container" style="max-width: 430px; margin: 4rem auto;">
+    <div id="adminLoginForm" class="admin-login-panel" style="background:#fff;box-shadow:var(--shadow);padding:2.5rem 2rem 2rem 2rem;border-radius:12px;">
+      <h2 class="section-title" style="margin-bottom: 1.5rem;">Admin Login</h2>
+      <form>
+        <div style="margin-bottom: 1rem;">
+          <label for="admin-username">Username</label>
+          <input id="admin-username" class="search-input" placeholder="Enter admin username" required style="margin-top:0.35em;width:100%;">
+        </div>
+        <div style="margin-bottom: 1.35rem;">
+          <label for="admin-password">Password</label>
+          <input id="admin-password" type="password" class="search-input" placeholder="Enter password" required style="margin-top:0.35em;width:100%;">
+        </div>
+        <button type="submit" id="adminLoginBtn" style="width:100%;background:var(--primary-color);color:#fff;border:none;padding:0.75rem;border-radius:6px;font-size:1.07rem;">Login</button>
+      </form>
+      <div id="loginError" style="color: #ef4444; margin-top: 1rem;display:none;">Invalid credentials.</div>
+    </div>
+    <section id="adminPanelSection" class="admin-panel" style="display: none;">
+      <h2 class="section-title">Admin Dashboard</h2>
+      <div class="admin-controls">
+        <button id="adminLogoutBtn" class="close-admin-panel">Logout</button>
+        <button id="adminAddProductBtn" class="add-product-btn">Add Product</button>
+      </div>
+      <div class="admin-table-wrapper">
+        <table class="admin-products-table">
+          <thead>
+            <tr>
+              <th>ID</th>
+              <th>Name</th>
+              <th>Category</th>
+              <th>Price</th>
+              <th>Edit</th>
+              <th>Delete</th>
+            </tr>
+          </thead>
+          <tbody id="adminProductsTbody">
+            <!-- Dynamic content -->
+          </tbody>
+        </table>
+      </div>
+      <div class="admin-privileges">
+        <h3>Privileges Management <span style="font-size: 0.9rem; color:#888;">(Static Example UI)</span></h3>
+        <ul>
+          <li><label><input type="checkbox" checked disabled> View Products</label></li>
+          <li><label><input type="checkbox" checked disabled> Edit Products</label></li>
+          <li><label><input type="checkbox" checked disabled> Delete Products</label></li>
+          <li><label><input type="checkbox" disabled> Manage Users</label></li>
+          <li><label><input type="checkbox" disabled> Access Reports</label></li>
+        </ul>
+      </div>
+    </section>
+  </div>
+  <script src="js/products.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopNow - Modern E-commerce</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container header-content">
+            <a href="/" class="logo">
+                <i class="fas fa-shopping-bag"></i>
+                ShopNow
+            </a>
+            <div class="search-bar">
+                <input type="text" class="search-input" placeholder="Search for products...">
+            </div>
+            <button class="mobile-menu-button">
+                <i class="fas fa-bars"></i>
+            </button>
+            <div class="nav-buttons">
+                <button class="cart-button">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count">0</span>
+                </button>
+                <button class="admin-login-btn" id="adminLoginBtnHeader" style="margin-left: 0.7rem; background: var(--primary-color); color: #fff; border: none; border-radius: 6px; padding: 0.5rem 1rem; font-size: .96rem; cursor: pointer;">Login as Admin</button>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container hero-content">
+            <h1>Welcome to ShopNow</h1>
+            <p>Discover amazing products at unbeatable prices</p>
+        </div>
+    </section>
+
+    <section class="categories">
+        <div class="container">
+            <h2 class="section-title">Shop by Category</h2>
+            <div class="category-grid">
+                <div class="category-card" data-category="Electronics">
+                    <img src="https://images.unsplash.com/photo-1498049794561-7780e7231661?auto=format&fit=crop&w=400" alt="Electronics" class="category-image">
+                    <div class="category-info">
+                        <h3>Electronics</h3>
+                    </div>
+                </div>
+                <div class="category-card" data-category="Fashion">
+                    <img src="https://images.unsplash.com/photo-1445205170230-053b83016050?auto=format&fit=crop&w=400" alt="Fashion" class="category-image">
+                    <div class="category-info">
+                        <h3>Fashion</h3>
+                    </div>
+                </div>
+                <div class="category-card" data-category="Home & Living">
+                    <img src="https://images.unsplash.com/photo-1484101403633-562f891dc89a?auto=format&fit=crop&w=400" alt="Home & Living" class="category-image">
+                    <div class="category-info">
+                        <h3>Home & Living</h3>
+                    </div>
+                </div>
+                <div class="category-card" data-category="Books">
+                    <img src="https://images.unsplash.com/photo-1495446815901-a7297e633e8d?auto=format&fit=crop&w=400" alt="Books" class="category-image">
+                    <div class="category-info">
+                        <h3>Books</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="products">
+        <div class="container">
+            <h2 class="section-title">Featured Products</h2>
+            <div class="filter-controls">
+                <button class="view-all-btn" id="viewAllBtn">View All Products</button>
+            </div>
+            <div class="product-grid">
+                <!-- Products will be dynamically loaded here -->
+            </div>
+        </div>
+    </section>
+
+    <div class="cart-modal">
+        <div class="cart-header">
+            <h3>Your Cart</h3>
+            <button class="close-cart"><i class="fas fa-times"></i></button>
+            <div class="cart-total">
+                Total: <span class="cart-total-amount">$0.00</span>
+            </div>
+        </div>
+        <div class="cart-items">
+            <!-- Cart items will be dynamically loaded here -->
+        </div>
+        <div class="cart-footer">
+            <button class="checkout-button">Proceed to Checkout</button>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>About ShopNow</h3>
+                    <p>Your trusted online shopping destination for quality products and amazing deals.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">Products</a></li>
+                        <li><a href="#">Categories</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Connect With Us</h3>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 ShopNow. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/products.js"></script>
+    <script src="js/main.js"></script>
+    <script>
+// Simple redirect for admin login button
+const adminLoginBtnHeader = document.getElementById('adminLoginBtnHeader');
+if (adminLoginBtnHeader) {
+  adminLoginBtnHeader.addEventListener('click', function() {
+    window.location.href = 'admin.html';
+  });
+}
+</script>
+</body>
+</html>
